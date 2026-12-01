@@ -17,21 +17,21 @@
     "format": "prettier --write ."
   },
   "dependencies": {
-    "keycloak-js": "^26.2.4",
-    "nuxt": "^4.6.2",
-    "vue": "^3.5.44",
-    "vue-router": "^5.4.0"
+    "keycloak-js": "^26.2.5",
+    "nuxt": "^4.7.0",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.1"
   },
   "devDependencies": {
     "@nuxt/eslint": "^1.17.0",
-    "@tailwindcss/vite": "^4.3.3",
-    "eslint": "^10.13.0",
+    "@tailwindcss/vite": "^4.3.5",
+    "eslint": "^10.15.0",
     "eslint-config-prettier": "^10.1.8",
-    "prettier": "^3.9.10",
+    "prettier": "^3.10.1",
     "prettier-plugin-tailwindcss": "^0.8.1",
-    "tailwindcss": "^4.3.3",
+    "tailwindcss": "^4.3.5",
     "typescript": "~6.0.3",
-    "vue-tsc": "^3.3.13"
+    "vue-tsc": "^3.3.14"
   },
   "pnpm": {
     "onlyBuiltDependencies": [
