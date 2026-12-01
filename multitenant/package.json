@@ -35,7 +35,7 @@
     "@nx/vite": "23.2.1",
     "@nx/vitest": "23.2.1",
     "@nx/web": "23.2.1",
-    "@nx/workspace": "23.2.1",
+    "@nx/workspace": "24.0.6",
     "@openapitools/openapi-generator-cli": "^2.42.0",
     "@tailwindcss/vite": "^4.3.3",
     "@testing-library/dom": "^10.4.2",
