@@ -22,7 +22,8 @@
       "unrs-resolver"
     ],
     "overrides": {
-      "tar@7": "^8.0.2"
+      "tar@7": "^8.0.2",
+      "minimatch@>=7 <11.0.8": "^11.0.12"
     }
   },
   "dependencies": {
